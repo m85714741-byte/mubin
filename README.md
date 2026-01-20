@@ -1,0 +1,2 @@
+# mubin
+salam baaryna jakshyby
